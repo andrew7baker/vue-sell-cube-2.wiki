@@ -15,3 +15,7 @@ src/cube-ui.js
 src/theme.styl
 vue.config.js
 ```	
+将 vue.config.js第61行
+改成  publicPath: ''
+
+[change baseUrl to publicPath](https://github.com/vuejs/vue-cli/issues/2493)
